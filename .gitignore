@@ -1,0 +1,16 @@
+# Local runtime files & third-party binaries
+logs/
+backups/
+lib/
+*.csv
+*.log
+*.bak
+auto_tune_report.json
+apply_log.txt
+config.json
+start_signal.txt
+stop_signal.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "smuDebugToolDir": "",
+  "profilePath": "",
+  "presentMonPath": "",
+  "gameProcess": "",
+  "roundSeconds": 45,
+  "settleSeconds": 4,
+  "waitForStartSignal": false,
+  "fmaxCandidates": [4850, 4650, 4450],
+  "enableCoDeepening": true,
+  "coStepOffsets": [-2, -4],
+  "coMaxNegative": -26,
+  "coMaxNegativeForDeepCore": -26
+}
